@@ -30,7 +30,8 @@ pi -e npm:pi-skillpack
 |---|---|---|
 | `grill-me` | manual | Relentless design-tree interview to sharpen a plan |
 | `grill-with-docs` | manual | The same interview, writing glossary and ADRs as you go |
-| `handoff` | manual | Compact the conversation into a handoff document |
+| `handoff` | manual | Compact the conversation into a handoff snapshot to paste into a fresh session |
+| `dev-workspace` | manual | Local-only dev workspace: `.dev/`, `AGENTS.md`, `STATE.md`, gitignore block, npm `files` |
 | `to-spec` | manual | Turn the conversation into a spec, saved locally |
 | `to-tickets` | manual | Break a plan into tracer-bullet tickets with blocking edges |
 | `writing-for-agents` | auto | Reference for writing skills, `AGENTS.md`, and agent docs |
