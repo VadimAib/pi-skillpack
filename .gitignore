@@ -5,5 +5,8 @@ __pycache__/
 Thumbs.db
 *.skill
 
-# local dev notes
-DEV.md
+# BEGIN pi-dev-workspace
+.dev/
+AGENTS.md
+.pi/skills/
+# END pi-dev-workspace

@@ -1,10 +1,10 @@
 ---
 name: handoff
-description: Compact the current conversation into a handoff document for another agent to pick up. Arguments describe what the next session will focus on.
+description: Compact the current conversation into a handoff snapshot the user can paste into a fresh session. Arguments describe what the next session will focus on.
 disable-model-invocation: true
 ---
 
-Write a handoff document summarising the current conversation so a fresh agent can continue the work. Save to the temporary directory of the user's OS (`$TMPDIR`, else `/tmp`; `%TEMP%` on Windows) - not the current workspace.
+Write a handoff snapshot summarising the current conversation so a fresh session can continue the work with far less context. Print it in the chat as a single fenced markdown block, ready to copy and paste. Do not write a file and do not save it into the workspace.
 
 Start the document with the date and time you wrote it, and tell the next agent that every claim was true then but may have moved on: check any state (branches, PRs, issues) before acting on it.
 
@@ -15,3 +15,5 @@ Do not duplicate content already captured in other artifacts (specs, plans, ADRs
 Redact any sensitive information, such as API keys, passwords, or personally identifiable information.
 
 If the user passed arguments, treat them as a description of what the next session will focus on and tailor the doc accordingly.
+
+This is a one-shot snapshot, not a project state file. Durable state (open tasks, tech debt, decisions) belongs in the project's own state file, not here.
