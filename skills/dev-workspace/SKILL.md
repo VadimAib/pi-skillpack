@@ -18,7 +18,7 @@ Gives a project one local-only workspace for dev material, excluded from git and
 | `.dev/experiments/` | throwaway prototypes | no |
 | `.dev/trash/` | things to delete later | no |
 | `.dev/STATE.md` | durable state: open tasks, tech debt, decisions | no |
-| `.dev/README.md` | generated index of what exists | no |
+| `.dev/INDEX.md` | generated index of what exists | no |
 | `AGENTS.md` (root) | stable pointer to `.dev/` | no |
 | `.pi/skills/` | local skills (pi discovers natively) | no |
 
@@ -70,7 +70,7 @@ Re-running is the normal case: folders come and go, `README.md` is regenerated, 
    ```
    # Local agent instructions (not committed)
 
-   Local dev material lives in `.dev/` — read `.dev/README.md` before starting work.
+   Local dev material lives in `.dev/` — read `.dev/INDEX.md` before starting work.
 
    ## Rules
    - `.dev/` is local-only: never commit or publish it.
@@ -79,7 +79,7 @@ Re-running is the normal case: folders come and go, `README.md` is regenerated, 
    ```
    Completion: file exists and names no folder that could disappear.
 
-6. **`.dev/README.md`** — regenerate on every run from the folders that actually exist. Disposable, so a full rewrite is correct here:
+6. **`.dev/INDEX.md`** — regenerate on every run from the folders that actually exist. Disposable, so a full rewrite is correct here:
    ```
    # Local dev workspace
 
