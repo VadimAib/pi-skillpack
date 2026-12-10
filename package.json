@@ -1,0 +1,39 @@
+{
+  "name": "pi-skillpack",
+  "version": "0.1.0",
+  "description": "A growing pack of minimal, pi-native skills for the coding agent.",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-coding-agent",
+    "skills",
+    "agent-skills",
+    "ai-agents",
+    "coding-agent",
+    "llm",
+    "developer-tools",
+    "prompt-engineering",
+    "workflow",
+    "automation"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/VadimAib/pi-skillpack.git"
+  },
+  "bugs": {
+    "url": "https://github.com/VadimAib/pi-skillpack/issues"
+  },
+  "homepage": "https://github.com/VadimAib/pi-skillpack#readme",
+  "files": [
+    "skills",
+    "README.md",
+    "LICENSE",
+    "THIRD-PARTY-NOTICES.md"
+  ],
+  "pi": {
+    "skills": [
+      "./skills"
+    ]
+  }
+}
