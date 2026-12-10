@@ -34,6 +34,7 @@ pi -e npm:pi-skillpack
 | `dev-workspace` | manual | Local-only dev workspace: `.dev/`, `AGENTS.md`, `STATE.md`, gitignore block, npm `files` |
 | `to-spec` | manual | Turn the conversation into a spec, saved locally |
 | `to-tickets` | manual | Break a plan into tracer-bullet tickets with blocking edges |
+| `publish-check` | auto | What becomes readable by strangers before a push, a PR, a screenshot: personal paths, names, secrets, git metadata |
 | `writing-for-agents` | auto | Reference for writing skills, `AGENTS.md`, and agent docs |
 | `skill-creator` | auto | Draft, test, validate, and package a skill |
 
