@@ -35,6 +35,7 @@ pi -e npm:pi-skillpack
 | `to-spec` | manual | Turn the conversation into a spec, saved locally |
 | `to-tickets` | manual | Break a plan into tracer-bullet tickets with blocking edges |
 | `context-budget` | manual | Keep a long session cheap: grep before reading, one heavy check per batch, never rewrite the conversation |
+| `session-debt` | manual | Record the problems a session hit as open tasks or tech debt in the owning project's dev file; asks when the owner is another repo |
 | `publish-check` | auto | What becomes readable by strangers before a push, a PR, a screenshot: personal paths, names, secrets, git metadata |
 | `writing-for-agents` | auto | Reference for writing skills, `AGENTS.md`, and agent docs |
 | `skill-creator` | auto | Draft, test, validate, and package a skill |
