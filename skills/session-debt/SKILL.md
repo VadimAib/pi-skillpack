@@ -11,17 +11,15 @@ Record it where the owner will see it, not where the session happened to run.
 
 ## 1. Collect
 
-A problem is anything that cost time, tokens or a step, or that will recur. The
-list below is examples, not a closed set:
+A problem is anything that cost time, tokens or a step, or that will recur. Five
+kinds, examples not a closed set:
 
-- a command that failed, was blocked, or needed a workaround;
-- a wrong assumption about the setup: paths, tools, who owns what;
-- a missing, stale or wrong document;
-- an ambiguous requirement that caused rework;
-- a skill or rule that did not fire, or fired wrongly;
-- an environment quirk: encoding, shell, permissions, line endings;
-- a process gap: a step that should have run and did not;
-- a design question that needs a decision.
+- **Tool**: a command failed, was blocked, or needed a workaround.
+- **Knowledge**: a wrong assumption about the setup, a missing or stale document,
+  an ambiguous requirement that caused rework.
+- **Process**: a skill or rule that did not fire, a step that should have run.
+- **Environment**: encoding, shell, permissions, line endings.
+- **Design**: a question that needs a decision.
 
 Show the list and ask which ones matter. A one-off typo is not debt; a blocked
 command that will block again is.
