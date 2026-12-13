@@ -31,7 +31,7 @@ Break the work into **tracer bullet** tickets.
 
 Give each ticket its **blocking edges**: the other tickets that must complete first. A ticket with no blockers can start immediately.
 
-**Wide refactors are the exception.** A wide refactor is one mechanical change (rename a column, retype a shared symbol) whose blast radius fans across the codebase, so no vertical slice can land green. Sequence it as **expand–contract**: expand (add the new form beside the old), migrate call sites in batches sized by blast radius (each batch its own ticket blocked by the expand), then contract (delete the old form, blocked by every migrate batch). When batches can't stay green alone, let them share an integration branch that all block a final integrate-and-verify ticket.
+**Wide refactors are the exception.** A wide refactor is one mechanical change (rename a column, retype a shared symbol) whose blast radius fans across the codebase, so no vertical slice can land green. Sequence it as **expand-contract**: expand (add the new form beside the old), migrate call sites in batches sized by blast radius (each batch its own ticket blocked by the expand), then contract (delete the old form, blocked by every migrate batch). When batches can't stay green alone, let them share an integration branch that all block a final integrate-and-verify ticket.
 
 ### 4. Quiz the user
 
@@ -45,7 +45,7 @@ Ask: is the granularity right? Are the blocking edges correct? Should any ticket
 
 ### 5. Save the tickets
 
-Write one file per ticket under `.scratch/<feature-slug>/issues/<NN>-<slug>.md`, numbered from `01` in dependency order (blockers first). Use the template below: one ticket per file, never a single combined file.
+Write one file per ticket under `.dev/specs/<feature-slug>/issues/<NN>-<slug>.md` (create the directory; ensure `.dev/` is in `.gitignore` - it is agent-facing, and the public tree gets only `AGENTS.md`), numbered from `01` in dependency order (blockers first). Use the template below: one ticket per file, never a single combined file.
 
 <local-ticket-template>
 
@@ -62,4 +62,4 @@ Write one file per ticket under `.scratch/<feature-slug>/issues/<NN>-<slug>.md`,
 
 </local-ticket-template>
 
-Avoid file paths or code snippets — they go stale. Exception: a prototype snippet that encodes a decision more precisely than prose (state machine, reducer, schema, type shape) may be inlined and noted as from a prototype.
+Avoid file paths or code snippets - they go stale. Exception: a prototype snippet that encodes a decision more precisely than prose (state machine, reducer, schema, type shape) may be inlined and noted as from a prototype.

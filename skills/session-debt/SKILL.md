@@ -56,12 +56,12 @@ Completion: every problem has one owner path.
 
 Check in this order, stop at the first that exists:
 
-1. `<owner>/.dev/STATE.md` — append under the section from step 2.
-2. `<owner>/.dev/` docs — read `.dev/INDEX.md` for where notes live.
+1. `<owner>/.dev/STATE.md` - append under the section from step 2.
+2. `<owner>/.dev/` docs - read `.dev/INDEX.md` for where notes live.
 3. The project's issue tracker, if the user wants it public.
 4. A TODO file the project already uses.
 
-If none exists, ask: create a dev workspace with `/skill:dev-workspace`, open an
+If none exists, ask: create `<owner>/.dev/STATE.md` (gitignored, agent-facing), open an
 issue, or skip. Never invent a new tracker.
 
 Completion: every problem has one destination, or an explicit skip.
@@ -71,7 +71,7 @@ Completion: every problem has one destination, or an explicit skip.
 One entry per problem, shaped by its kind:
 
 ```markdown
-### <short title> — <date>
+### <short title> - <date>
 
 <what happened, with the exact command, path or quote>
 

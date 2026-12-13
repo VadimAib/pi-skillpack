@@ -10,9 +10,9 @@ Take the current conversation context and codebase understanding and produce a s
 
 1. Explore the repo to understand the current state, if you haven't already. Use the project's domain glossary vocabulary and respect any ADRs in the area.
 
-2. Sketch the seams at which you will test the feature. Prefer existing seams; use the highest seam possible. If new seams are needed, propose them at the highest point you can. Fewer seams is better — ideally one. Check with the user that these seams match their expectations.
+2. Sketch the seams at which you will test the feature. Prefer existing seams; use the highest seam possible. If new seams are needed, propose them at the highest point you can. Fewer seams is better - ideally one. Check with the user that these seams match their expectations.
 
-3. Write the spec using the template below and save it to `.scratch/<feature-slug>/spec.md` (create the directory). Tell the user the path.
+3. Write the spec using the template below and save it to `.dev/specs/<feature-slug>/spec.md` (create the directory; ensure `.dev/` is in `.gitignore` - it is agent-facing, and the public tree gets only `AGENTS.md`). Tell the user the path.
 
 <spec-template>
 
@@ -38,7 +38,7 @@ A long, numbered list. Format: `1. As an <actor>, I want a <feature>, so that <b
 - API contracts
 - Specific interactions
 
-Do NOT include file paths or code snippets — they go stale. Exception: a prototype snippet that encodes a decision more precisely than prose (state machine, reducer, schema, type shape) may be inlined and noted as from a prototype.
+Do NOT include file paths or code snippets - they go stale. Exception: a prototype snippet that encodes a decision more precisely than prose (state machine, reducer, schema, type shape) may be inlined and noted as from a prototype.
 
 ## Testing Decisions
 

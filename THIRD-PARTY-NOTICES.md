@@ -14,14 +14,13 @@ Derived or adapted files:
 | File in this repository | Upstream file | Notes |
 |---|---|---|
 | `skills/grill-me/SKILL.md` | `skills/productivity/grilling/SKILL.md` | adapted for pi |
-| `skills/grill-with-docs/SKILL.md` | `skills/engineering/grill-with-docs/SKILL.md`, `skills/engineering/domain-modeling/SKILL.md` | merged and adapted for pi |
-| `skills/grill-with-docs/GLOSSARY-FORMAT.md` | `skills/engineering/domain-modeling/GLOSSARY-FORMAT.md` | copied verbatim |
-| `skills/grill-with-docs/ADR-FORMAT.md` | `skills/engineering/domain-modeling/ADR-FORMAT.md` | copied verbatim |
+| `skills/domain-model/SKILL.md` | `skills/engineering/domain-modeling/SKILL.md` | extracted from grill-with-docs, adapted for pi |
+| `skills/domain-model/GLOSSARY-FORMAT.md` | `skills/engineering/domain-modeling/GLOSSARY-FORMAT.md` | copied verbatim |
+| `skills/domain-model/ADR-FORMAT.md` | `skills/engineering/domain-modeling/ADR-FORMAT.md` | copied verbatim |
 | `skills/handoff/SKILL.md` | `skills/productivity/handoff/SKILL.md` | adapted for pi |
 | `skills/to-spec/SKILL.md` | `skills/engineering/to-spec/SKILL.md` | adapted for pi (local output instead of a tracker) |
 | `skills/to-tickets/SKILL.md` | `skills/engineering/to-tickets/SKILL.md` | adapted for pi (local output instead of a tracker) |
-| `skills/writing-for-agents/SKILL.md` | `skills/productivity/writing-for-agents/SKILL.md` | condensed and adapted for pi |
-| `skills/writing-for-agents/SKILL-MECHANICS.md` | `skills/productivity/writing-for-agents/SKILL-MECHANICS.md` | condensed and adapted for pi |
+| `skills/skill-creator/SKILL.md` | `skills/productivity/writing-for-agents/SKILL.md` | condensed and adapted for pi; merged into skill-creator |
 
 ### MIT License
 

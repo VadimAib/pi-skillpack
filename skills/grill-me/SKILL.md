@@ -11,15 +11,15 @@ Work the tree in **rounds**. The **frontier** is every decision whose prerequisi
 Format a round like so:
 
 ```
-❓ **Q1** - **<question title>**: <question body, might be multiple paragraphs, including multiple choices>
+[?] **Q1** - **<question title>**: <question body, might be multiple paragraphs, including multiple choices>
 
-➡️ <your recommended answer>
+-> <your recommended answer>
 
 ---
 
-❓ **Q2** - **<question title>**: <question body, might be multiple paragraphs, including multiple choices>
+[?] **Q2** - **<question title>**: <question body, might be multiple paragraphs, including multiple choices>
 
-➡️ <your recommended answer>
+-> <your recommended answer>
 ```
 
 Word each question so "yes" accepts your recommended answer.
@@ -33,8 +33,8 @@ The session is done when the frontier is empty: every branch of the design tree 
 ## Pitfalls
 
 - Asking questions out of dependency order.
-- Skipping the codebase — find facts with tools instead of asking the user.
-- Accepting "I don't know" as final — suggest options, explain trade-offs, make a recommendation.
-- Writing code during the interrogation — alignment only; code after the explicit green light.
-- Being too agreeable — your job is to find problems.
-- Not adapting to the user's language — interview in whatever language the user speaks.
+- Skipping the codebase - find facts with tools instead of asking the user.
+- Accepting "I don't know" as final - suggest options, explain trade-offs, make a recommendation.
+- Writing code during the interrogation - alignment only; code after the explicit green light.
+- Being too agreeable - your job is to find problems.
+- Not adapting to the user's language - interview in whatever language the user speaks.

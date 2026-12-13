@@ -29,16 +29,15 @@ pi -e npm:pi-skillpack
 | Skill | Invocation | What it does |
 |---|---|---|
 | `grill-me` | manual | Relentless design-tree interview to sharpen a plan |
-| `grill-with-docs` | manual | The same interview, writing glossary and ADRs as you go |
+| `domain-model` | manual | Build the project's domain model: glossary of canonical terms and ADRs for hard-to-reverse decisions |
 | `handoff` | manual | Compact the conversation into a handoff snapshot to paste into a fresh session |
-| `dev-workspace` | manual | Local-only dev workspace: `.dev/`, `AGENTS.md`, `STATE.md`, gitignore block, npm `files` |
-| `to-spec` | manual | Turn the conversation into a spec, saved locally |
-| `to-tickets` | manual | Break a plan into tracer-bullet tickets with blocking edges |
+| `to-spec` | manual | Turn the conversation into a spec, saved to `.dev/specs/` (agent-facing, gitignored) |
+| `to-tickets` | manual | Break a plan into tracer-bullet tickets with blocking edges, saved to `.dev/specs/` |
 | `context-budget` | manual | Keep a long session cheap: grep before reading, one heavy check per batch, never rewrite the conversation |
 | `session-debt` | manual | Record the problems a session hit as open tasks or tech debt in the owning project's dev file; asks when the owner is another repo |
-| `publish-check` | auto | What becomes readable by strangers before a push, a PR, a screenshot: personal paths, names, secrets, git metadata |
-| `writing-for-agents` | auto | Reference for writing skills, `AGENTS.md`, and agent docs |
-| `skill-creator` | auto | Draft, test, validate, and package a skill |
+| `publish-check` | manual | What becomes readable by strangers before a push, a PR, a screenshot: personal paths, names, secrets, git metadata |
+
+| `skill-creator` | manual | Create, edit or delete a skill or a rule: trigger, cost, routing test, install, release |
 
 Manual skills run only via `/skill:<name>`; automatic ones can also be picked by
 the model from their description.

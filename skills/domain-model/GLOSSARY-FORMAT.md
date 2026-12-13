@@ -1,5 +1,8 @@
 # GLOSSARY.md Format
 
+The glossary lives in `.dev/GLOSSARY.md` (gitignored, agent-facing). Human-facing
+docs are a separate request; this file is for the model's orientation.
+
 ## Structure
 
 ```md
@@ -32,30 +35,30 @@ _Avoid_: Client, buyer, account
 
 ## Single vs multi-context repos
 
-**Single context (most repos):** One `GLOSSARY.md` at the repo root.
+**Single context (most repos):** One `.dev/GLOSSARY.md`.
 
-**Multiple contexts:** A `GLOSSARY-MAP.md` at the repo root lists the contexts, where they live, and how they relate to each other:
+**Multiple contexts:** A `.dev/GLOSSARY-MAP.md` lists the contexts, where they live, and how they relate to each other:
 
 ```md
 # Glossary Map
 
 ## Contexts
 
-- [Ordering](./src/ordering/GLOSSARY.md): receives and tracks customer orders
-- [Billing](./src/billing/GLOSSARY.md): generates invoices and processes payments
-- [Fulfillment](./src/fulfillment/GLOSSARY.md): manages warehouse picking and shipping
+- [Ordering](./ordering/GLOSSARY.md): receives and tracks customer orders
+- [Billing](./billing/GLOSSARY.md): generates invoices and processes payments
+- [Fulfillment](./fulfillment/GLOSSARY.md): manages warehouse picking and shipping
 
 ## Relationships
 
-- **Ordering → Fulfillment**: Ordering emits `OrderPlaced` events; Fulfillment consumes them to start picking
-- **Fulfillment → Billing**: Fulfillment emits `ShipmentDispatched` events; Billing consumes them to generate invoices
-- **Ordering ↔ Billing**: Shared types for `CustomerId` and `Money`
+- **Ordering -> Fulfillment**: Ordering emits `OrderPlaced` events; Fulfillment consumes them to start picking
+- **Fulfillment -> Billing**: Fulfillment emits `ShipmentDispatched` events; Billing consumes them to generate invoices
+- **Ordering <-> Billing**: Shared types for `CustomerId` and `Money`
 ```
 
-The skill infers which structure applies:
+All context glossaries live under `.dev/`, next to the map. The skill infers which structure applies:
 
-- If `GLOSSARY-MAP.md` exists, read it to find contexts
-- If only a root `GLOSSARY.md` exists, single context
-- If neither exists, create a root `GLOSSARY.md` lazily when the first term is resolved
+- If `.dev/GLOSSARY-MAP.md` exists, read it to find contexts
+- If only `.dev/GLOSSARY.md` exists, single context
+- If neither exists, create `.dev/GLOSSARY.md` lazily when the first term is resolved
 
 When multiple contexts exist, infer which one the current topic relates to. If unclear, ask.

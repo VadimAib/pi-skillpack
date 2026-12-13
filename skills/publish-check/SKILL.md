@@ -1,6 +1,7 @@
 ---
 name: publish-check
-description: Before a push, a PR, an issue, a screenshot, a published page, or an answer carrying someone else's data: check what becomes readable by strangers - personal paths and usernames, names and emails, hostnames, private project and client names, third-party data, session dumps, git author metadata, secrets in the deleted history. Not for a local commit, a private branch or a push only you can read. Load for "push", "publish", "make it public", "open a PR", "is it safe to push", "why is my name in the repo".
+description: "Before a push, a PR, an issue, a screenshot, a published page, or an answer carrying someone else's data: check what becomes readable by strangers - personal paths and usernames, names and emails, hostnames, private project and client names, third-party data, session dumps, git author metadata, secrets in the deleted history. Not for a local commit, a private branch or a push only you can read."
+disable-model-invocation: true
 ---
 
 # publish-check - nothing private reaches a public surface

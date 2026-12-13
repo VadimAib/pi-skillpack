@@ -1,8 +1,9 @@
 # ADR Format
 
-ADRs live in `docs/adr/` and use sequential numbering: `0001-slug.md`, `0002-slug.md`, etc.
+ADRs live in `.dev/adr/` (gitignored, agent-facing) and use sequential numbering:
+`0001-slug.md`, `0002-slug.md`, etc. The public tree is not touched.
 
-Create the `docs/adr/` directory lazily: only when the first ADR is needed.
+Create the `.dev/adr/` directory lazily: only when the first ADR is needed.
 
 ## Template
 
@@ -27,7 +28,7 @@ The code says _what_ the app does, and stays the source of truth for it. An ADR 
 
 ## Numbering
 
-Scan `docs/adr/` for the highest existing number and increment by one.
+Scan `.dev/adr/` for the highest existing number and increment by one.
 
 ## When to offer an ADR
 
