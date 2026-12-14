@@ -1,5 +1,5 @@
 ---
-name: to-spec
+name: spec-draft
 description: "Turn the current conversation into a spec and save it locally: no interview, just synthesis of what you've already discussed."
 disable-model-invocation: true
 ---

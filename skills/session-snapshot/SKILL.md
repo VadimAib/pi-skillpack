@@ -1,5 +1,5 @@
 ---
-name: handoff
+name: session-snapshot
 description: Compact the current conversation into a handoff snapshot the user can paste into a fresh session. Arguments describe what the next session will focus on.
 disable-model-invocation: true
 ---

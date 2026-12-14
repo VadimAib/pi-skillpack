@@ -1,6 +1,6 @@
 {
   "name": "pi-skillpack",
-  "version": "0.5.0",
+  "version": "1.0.0",
   "description": "A growing pack of minimal, pi-native skills for the coding agent.",
   "keywords": [
     "pi-package",

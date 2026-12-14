@@ -28,11 +28,11 @@ pi -e npm:pi-skillpack
 
 | Skill | Invocation | What it does |
 |---|---|---|
-| `grill-me` | manual | Relentless design-tree interview to sharpen a plan |
+| `deep-dive` | manual | Relentless design-tree interview to sharpen a plan |
 | `domain-model` | manual | Build the project's domain model: glossary of canonical terms and ADRs for hard-to-reverse decisions |
-| `handoff` | manual | Compact the conversation into a handoff snapshot to paste into a fresh session |
-| `to-spec` | manual | Turn the conversation into a spec, saved to `.dev/specs/` (agent-facing, gitignored) |
-| `to-tickets` | manual | Break a plan into tracer-bullet tickets with blocking edges, saved to `.dev/specs/` |
+| `session-snapshot` | manual | Compact the conversation into a handoff snapshot to paste into a fresh session |
+| `spec-draft` | manual | Turn the conversation into a spec, saved to `.dev/specs/` (agent-facing, gitignored) |
+| `ticket-breakdown` | manual | Break a plan into tracer-bullet tickets with blocking edges, saved to `.dev/specs/` |
 | `context-budget` | manual | Keep a long session cheap: grep before reading, one heavy check per batch, never rewrite the conversation |
 | `session-debt` | manual | Record the problems a session hit as open tasks or tech debt in the owning project's dev file; asks when the owner is another repo |
 | `publish-check` | manual | What becomes readable by strangers before a push, a PR, a screenshot: personal paths, names, secrets, git metadata |
