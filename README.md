@@ -35,8 +35,8 @@ pi -e npm:pi-skillpack
 | `ticket-breakdown` | manual | Break a plan into tracer-bullet tickets with blocking edges, saved to `.dev/specs/` |
 | `context-budget` | manual | Keep a long session cheap: grep before reading, one heavy check per batch, never rewrite the conversation |
 | `session-debt` | manual | Record the problems a session hit as open tasks or tech debt in the owning project's dev file; asks when the owner is another repo |
+| `session-wrap-up` | manual | Wrap-up mode: stop deciding, inventory every open item, classify it, append to the owner's state file, end with a session snapshot |
 | `publish-check` | manual | What becomes readable by strangers before a push, a PR, a screenshot: personal paths, names, secrets, git metadata |
-
 | `skill-creator` | manual | Create, edit or delete a skill or a rule: trigger, cost, routing test, install, release |
 
 Manual skills run only via `/skill:<name>`; automatic ones can also be picked by
