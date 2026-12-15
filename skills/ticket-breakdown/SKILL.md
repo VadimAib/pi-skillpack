@@ -13,12 +13,12 @@ disable-model-invocation: true
 If the user has not specified what to break down into tickets (no spec path, no issue, no clear subject in the conversation), do not ask "what CLI tool?" in isolation. Instead:
 
 1. **Analyse the context.** Scan the conversation for the problem to solve, the tech stack, the target audience, and any existing artefacts (specs, drafts, code).
-2. **Propose all viable options.** Offer 3–7 options for what could be built. For each option state:
-   - **Name** and **purpose** – what it is and what problem it solves.
-   - **Pros** – the facts that make this option win.
-   - **Cons** – the costs, trade-offs, and limitations.
-   - **Nuances** – the deciding facts that tip the balance one way or another.
-   - **Recommendation** – which option to pick and the exact fact it rests on.
+2. **Propose all viable options.** Offer 3-7 options for what could be built. For each option state:
+   - **Name** and **purpose** - what it is and what problem it solves.
+   - **Pros** - the facts that make this option win.
+   - **Cons** - the costs, trade-offs, and limitations.
+   - **Nuances** - the deciding facts that tip the balance one way or another.
+   - **Recommendation** - which option to pick and the exact fact it rests on.
 3. **Ask the user to choose.** Present the options and ask: "Which option do you want to proceed with?" or "Propose your own variant."
 4. **Only after a choice is made** proceed to step 1 (Gather context) with the chosen subject.
 

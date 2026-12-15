@@ -30,10 +30,9 @@ pi -e npm:pi-skillpack
 |---|---|---|
 | `deep-dive` | manual | Relentless design-tree interview to sharpen a plan |
 | `domain-model` | manual | Build the project's domain model: glossary of canonical terms and ADRs for hard-to-reverse decisions |
-| `session-snapshot` | manual | Compact the conversation into a handoff snapshot to paste into a fresh session |
+| `session-snapshot` | manual | Compact the conversation into a handoff snapshot to paste into a fresh session; the cheap way out of a long, expensive one |
 | `spec-draft` | manual | Turn the conversation into a spec, saved to `.dev/specs/` (agent-facing, gitignored) |
 | `ticket-breakdown` | manual | Break a plan into tracer-bullet tickets with blocking edges, saved to `.dev/specs/` |
-| `context-budget` | manual | Keep a long session cheap: grep before reading, one heavy check per batch, never rewrite the conversation |
 | `session-debt` | manual | Record the problems a session hit as open tasks or tech debt in the owning project's dev file; asks when the owner is another repo |
 | `session-wrap-up` | manual | Wrap-up mode: stop deciding, inventory every open item, classify it, append to the owner's state file, end with a session snapshot |
 | `publish-check` | manual | What becomes readable by strangers before a push, a PR, a screenshot: personal paths, names, secrets, git metadata |

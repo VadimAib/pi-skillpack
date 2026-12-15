@@ -1,10 +1,12 @@
 ---
 name: session-snapshot
-description: Compact the current conversation into a handoff snapshot the user can paste into a fresh session. Arguments describe what the next session will focus on.
+description: Compact the current conversation into a handoff snapshot the user can paste into a fresh session. Arguments describe what the next session will focus on. Use when the session is long or expensive.
 disable-model-invocation: true
 ---
 
 Write a handoff snapshot summarising the current conversation so a fresh session can continue the work with far less context. Print it in the chat as a single fenced markdown block, ready to copy and paste. Do not write a file and do not save it into the workspace.
+
+Never rewrite or compact the conversation to save tokens: it drops the prompt cache and the next request is billed in full. The snapshot is the cheap way out - start a fresh session with it.
 
 Start the document with the date and time you wrote it, and tell the next agent that every claim was true then but may have moved on: check any state (branches, PRs, issues) before acting on it.
 
