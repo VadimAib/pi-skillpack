@@ -1,4 +1,4 @@
-# Scratch log — session <date>
+# Scratch log - session <date>
 
 Location: `.dev/scratch/SESSION_LOG.md` (agent-facing, gitignored)
 

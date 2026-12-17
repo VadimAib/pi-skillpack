@@ -28,7 +28,7 @@ Classify each open item by kind and map to the section:
 | Tech debt | known limitation, no fix yet | `## Open questions / tech debt` |
 | Decision | two options, needs a choice | `## Open questions` |
 
-Use the same shapes as `session-debt`: each entry carries a short title, a reproduction (exact command, path or quote), a kind line, and an acceptance check.
+Use the same entry shape as the owner's state file: each entry carries a short title, a reproduction (exact command, path or quote), a kind line, and an acceptance check.
 
 ## 4. Find the owner's record
 

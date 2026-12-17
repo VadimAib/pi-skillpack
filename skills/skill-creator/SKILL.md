@@ -130,7 +130,7 @@ Completion: no file, junction or README row remains, and the version reflects th
 Does the description fire on the right branch?
 
 1. Write one prompt per branch the description claims.
-2. Run each in a fresh session with the skill installed. An automated harness: `.dev/tools/abtest/session-debt-test.py` (a scenario is a prompt plus an expected outcome, run N times, scored on a checklist, not on the transcript's tone).
+2. Run each in a fresh session with the skill installed. An automated harness: `.dev/tools/abtest/harness-retro-test.py` (a scenario is a prompt plus an expected outcome, run N times, scored on a checklist, not on the transcript's tone).
 3. Count how many load the skill.
 
 A description with four branches fired 0/3; single-branch descriptions with the trigger front-loaded fired 3/3. Split the description or front-load the trigger until each branch fires.

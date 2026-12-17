@@ -86,7 +86,7 @@ Completion: the table is complete and exactly one row is recommended.
 No edits, no tests, no installs, no version bumps. The output is the proposal. Ask which one to implement; then hand off:
 
 - a new or edited skill or rule -> `skill-creator`;
-- a problem to record in the owner's state file -> `session-debt`;
+- a problem to record in the owner's state file -> `session-wrap-up`;
 - an extension -> the extension's own repo, with the evidence above.
 
 Do not start implementing in the same turn.

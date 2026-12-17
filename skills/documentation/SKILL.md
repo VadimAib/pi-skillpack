@@ -4,7 +4,7 @@ description: Document code changes after session goals are met. Use a scratch lo
 disable-model-invocation: true
 ---
 
-# Documentation: scratch log → final doc
+# Documentation: scratch log -> final doc
 
 ## When to invoke
 
@@ -57,9 +57,9 @@ What the skill does:
 
 1. Reads `.dev/scratch/SESSION_LOG.md` (changes, decisions, items still to document).
 2. Reads the current code / files that changed.
-3. Writes the final documentation **once**: README, API docs, CHANGELOG, or ADR — whichever the scratch log lists.
+3. Writes the final documentation **once**: README, API docs, CHANGELOG, or ADR - whichever the scratch log lists.
 4. Adds the date and version of last update.
 5. Removes references to deleted code.
-6. Does **not** edit `README.md`, `API.md`, `CHANGELOG.md`, or ADRs during the session — only after goals are met.
+6. Does **not** edit `README.md`, `API.md`, `CHANGELOG.md`, or ADRs during the session - only after goals are met.
 
 The skill is manual: it never auto-fires. If no scratch log exists, it reports that and asks the user to create one first.
