@@ -34,7 +34,6 @@ pi -e npm:pi-skillpack
 | `session-snapshot` | manual | Compact the conversation into a handoff snapshot to paste into a fresh session; the cheap way out of a long, expensive one |
 | `spec-draft` | manual | Turn the conversation into a spec, saved to `.dev/specs/` (agent-facing, gitignored) |
 | `ticket-breakdown` | manual | Break a plan into tracer-bullet tickets with blocking edges, saved to `.dev/specs/` |
-| `session-debt` | manual | Record the problems a session hit as open tasks or tech debt in the owning project's dev file; asks when the owner is another repo |
 | `harness-retro` | manual | Review a session for harness gaps: friction a skill, rule or extension would prevent; proposes ranked fixes, changes nothing |
 | `session-wrap-up` | manual | Wrap-up mode: stop deciding, inventory every open item, classify it, append to the owner's state file, end with a session snapshot |
 | `publish-check` | manual | What becomes readable by strangers before a push, a PR, a screenshot: personal paths, names, secrets, git metadata |
