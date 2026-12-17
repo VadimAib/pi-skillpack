@@ -10,7 +10,7 @@ disable-model-invocation: true
 
 Invoke with `/skill:research-collect <topic> <target folder> [optional hypothesis]`. Example:
 
-`/skill:research-collect optimal project architecture .dev/researches/architecture`
+`/skill:research-collect optimal project architecture ./researches/architecture`
 
 Manual skill: always-on cost 0.
 
@@ -19,18 +19,12 @@ Manual skill: always-on cost 0.
 Single free-form request. Parse into:
 
 - topic: what to research
-- target folder: where to write (default `.dev/researches/<topic-slug>/`)
+- target folder: where to write (default `./researches/<topic-slug>/`, relative to where the agent is launched)
 - optional working hypothesis: claim to test
 
 ## Step 1. Recommend categories
 
-Analyze the conversation context and the topic. Propose a list of up to 5 categories from the fixed taxonomy:
-
-- Academic & research
-- Standards & official documentation
-- Vendor engineering
-- Expert & practitioner
-- Community & local-language resources
+Analyze the conversation context and the topic. Recommend a list of up to 5 categories grounded in that context (not from a fixed list).
 
 Show the proposed list to the user and wait for confirmation or correction before searching.
 
@@ -42,7 +36,7 @@ Search EN first, then the confirmed languages in order. Try multiple engines, to
 
 For each source create `sources/NN-slug.md`:
 
-- `- Category:` line (one of the confirmed categories)
+- `- Category:` line (one of the recommended categories)
 - URL
 - language
 - distilled key takeaways (bullets, no full-page dumps)
@@ -74,4 +68,4 @@ Completion: map names all files and the add-a-source rule.
 
 ## Completion
 
-Folder passes checklist: EN + at least 2 other languages; every source note has category/URL/takeaways (+relevance iff hypothesis); 00-overview index matches sources/ 1:1; AGENTS.md maps files and add-source rule; no full-page dumps; category names only when they occur.
+Folder passes checklist: EN + at least 2 other languages; every source note has category/URL/takeaways (+relevance iff hypothesis); 00-overview index matches sources/ 1:1; AGENTS.md maps files and add-source rule; no full-page dumps; categories come from context, not a fixed list.
