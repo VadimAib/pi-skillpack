@@ -28,7 +28,7 @@ Always invoke it explicitly with `/skill:documentation` when you are about to:
 
 - Freeze the code.
 - Read `.dev/scratch/SESSION_LOG.md`.
-- Write the final documentation **once** from the scratch log and the current code.
+- Write the final documentation **once** from the scratch log and the current code, in English.
 - Use `references/final-doc-checklist.md`.
 - Add date and version of last update.
 - Remove references to deleted code.

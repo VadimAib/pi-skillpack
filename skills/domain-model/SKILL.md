@@ -30,8 +30,8 @@ If a `.dev/GLOSSARY-MAP.md` exists, the repo has multiple contexts; the map poin
 - **Sharpen fuzzy language**: propose precise canonical terms for vague/overloaded words.
 - **Discuss concrete scenarios**: stress-test domain relationships with specific edge cases.
 - **Cross-reference with code**: when the user states how something works, check whether the code agrees; surface contradictions.
-- **Update the glossary inline**: when a term is resolved, update `.dev/GLOSSARY.md` right there. It must be devoid of implementation details. Format: [GLOSSARY-FORMAT.md](./GLOSSARY-FORMAT.md).
-- **Offer ADRs sparingly**: only when all three are true - hard to reverse, surprising without context, result of a real trade-off. Use `.dev/adr/NNNN-<slug>.md`. Format: [ADR-FORMAT.md](./ADR-FORMAT.md).
+- **Update the glossary inline**: when a term is resolved, update `.dev/GLOSSARY.md` right there, in English. It must be devoid of implementation details. Format: [GLOSSARY-FORMAT.md](./GLOSSARY-FORMAT.md).
+- **Offer ADRs sparingly**: only when all three are true - hard to reverse, surprising without context, result of a real trade-off. Use `.dev/adr/NNNN-<slug>.md`. Format: [ADR-FORMAT.md](./ADR-FORMAT.md). Write glossary entries and ADRs in English.
 
 ## Pitfalls
 

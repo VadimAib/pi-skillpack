@@ -8,9 +8,9 @@ disable-model-invocation: true
 
 ## When to invoke
 
-Invoke with `/skill:research-collect <topic> <target folder> [optional hypothesis]`. Example:
+Invoke with `/skill:research-collect <topic> [optional hypothesis]`. Example:
 
-`/skill:research-collect optimal project architecture ./researches/architecture`
+`/skill:research-collect optimal project architecture`
 
 Manual skill: always-on cost 0.
 
@@ -19,8 +19,13 @@ Manual skill: always-on cost 0.
 Single free-form request. Parse into:
 
 - topic: what to research
-- target folder: where to write (default `./researches/<topic-slug>/`, relative to where the agent is launched)
 - optional working hypothesis: claim to test
+
+All output is written directly into the current working directory (where the agent is launched), no target folder and no topic subfolder:
+
+- `sources/NN-slug.md` - one per source
+- `00-overview.md` - synthesis
+- `AGENTS.md` - local rules + map
 
 ## Step 1. Recommend categories
 
@@ -68,4 +73,4 @@ Completion: map names all files and the add-a-source rule.
 
 ## Completion
 
-Folder passes checklist: EN + at least 2 other languages; every source note has category/URL/takeaways (+relevance iff hypothesis); 00-overview index matches sources/ 1:1; AGENTS.md maps files and add-source rule; no full-page dumps; categories come from context, not a fixed list.
+Current directory passes checklist: EN + at least 2 other languages; every source note has category/URL/takeaways (+relevance iff hypothesis); 00-overview index matches sources/ 1:1; AGENTS.md maps files and add-source rule; no full-page dumps; categories come from context, not a fixed list.

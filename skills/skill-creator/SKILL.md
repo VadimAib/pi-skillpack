@@ -108,7 +108,7 @@ New-Item -ItemType Junction -Path '~/.pi/agent/skills/<name>' -Target '<repo>/sk
 Remove-Item '~/.pi/agent/skills/<name>'   # to remove; never rm -rf
 ```
 
-Release a pack version: bump `package.json`, `git push --follow-tags`, `npm publish --access public`. No GitHub release: tags are the record. A removal is a breaking change; bump major.
+Release a pack version: bump `package.json`, `git push --follow-tags`, `npm publish --access public`. Commits need an explicit human request - do not commit or push without it. No GitHub release: tags are the record. A removal is a breaking change; bump major.
 
 Share one skill: `python -m scripts.package_skill <skill-dir>` from this directory.
 
