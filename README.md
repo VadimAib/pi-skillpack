@@ -29,6 +29,7 @@ pi -e npm:pi-skillpack
 | Skill | Invocation | What it does |
 |---|---|---|
 | `project-init` | manual | Set up the agent-facing layer: a thin `AGENTS.md`, a `.dev/` workspace, and a guard extension for protected paths. Asks before every write |
+| `project-migrate` | manual | Bring an old project to the same architecture: analysis, a bounded interview, section accounting, per-item consent. Relocates, never deletes; refuses to run without git |
 | `arch-review` | manual | Measure a project's structure on six dimensions and return a verdict - no change or at most 3 findings with options, route and cost; writes one ADR only when the decision is hard to reverse |
 | `deep-dive` | manual | Relentless design-tree interview to sharpen a plan |
 | `domain-model` | manual | Build the project's domain model: glossary of canonical terms and ADRs for hard-to-reverse decisions |
