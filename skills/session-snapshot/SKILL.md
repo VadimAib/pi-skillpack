@@ -19,3 +19,13 @@ Redact any sensitive information, such as API keys, passwords, or personally ide
 If the user passed arguments, treat them as a description of what the next session will focus on and tailor the doc accordingly.
 
 This is a one-shot snapshot, not a project state file. Durable state (open tasks, tech debt, decisions) belongs in the project's own state file, not here.
+
+## Completion
+
+The snapshot is done when:
+
+- it opens with the date and time and the warning that claims may have moved on;
+- it names what the next session focuses on and which skills to invoke;
+- it references specs, plans, ADRs and commits by path instead of restating them;
+- it contains no secrets, tokens or personal data;
+- it is printed as one fenced block and no file was written.

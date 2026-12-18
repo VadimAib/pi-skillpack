@@ -72,17 +72,43 @@ Rules:
 - No secrets, tokens, personal paths or names. Redact them.
 - Append; never rewrite the section or regenerate the file.
 
-## 6. Refresh specs and tickets
+## 6. Prune what is closed
 
-If this session produced a spec (via `spec-draft`) or a ticket breakdown (via `ticket-breakdown`), refresh them so they reflect the current state of the plan. Tell the user the paths.
+Before adding, remove what is already done. Read the owner's state file and check every item
+under `## Next steps` and `## Open questions / tech debt`: is it still open? A shipped task, a
+fixed bug or a superseded decision is not state - it is history.
 
-## 7. End with a handoff snapshot
+- Move a closed item to `## Done` as one line: what closed, the date, the commit or version.
+- Delete an item that no longer matters, and say so in the chat.
+- Never delete an item you cannot verify as closed. Ask instead.
 
-Delegate to the `session-snapshot` skill: invoke `/skill:session-snapshot` with arguments describing what the next session will focus on. Print the snapshot in the chat as a single fenced markdown block. Do not write a file and do not save it into the workspace.
+Append is for new entries. The state file is a working set, not an archive: a file that only
+grows stops being read.
 
-This is a one-shot snapshot, not a project state file. Durable state (open tasks, tech debt, decisions) belongs in the project's own state file, not here.
+Completion: every item left in the state file is still open, and each removal is named.
 
-## 8. Never commit without an explicit request
+## 7. Refresh specs and tickets
+
+If this session produced a spec (via `spec-draft`) or a ticket breakdown (via
+`ticket-breakdown`), refresh them so they reflect the current state of the plan. Tell the user
+the paths. Those skills may not be installed; if they are not, skip this step and say so.
+
+## 8. End with a handoff snapshot
+
+Write a handoff snapshot summarising this session so a fresh session can continue with far
+less context. Print it in the chat as a single fenced markdown block, ready to copy and
+paste. Do not write a file and do not save it into the workspace.
+
+Start it with the date and time, and tell the next agent that every claim was true then but
+may have moved on: check any state (branches, PRs, issues) before acting on it. Include a
+"suggested skills" section naming which skills the next agent should invoke via `/skill:name`.
+Do not duplicate content already captured in specs, plans, ADRs or commits - reference them by
+path. Redact secrets, tokens and personal data.
+
+This is a one-shot snapshot, not a project state file. Durable state (open tasks, tech debt,
+decisions) belongs in the project's own state file, not here.
+
+## 9. Never commit without an explicit request
 
 Do not commit, tag or push anything. If the user wants the changes persisted, they will ask.
 

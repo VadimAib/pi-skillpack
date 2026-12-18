@@ -103,17 +103,17 @@ Completion: every finding names one surface.
 
 - `No change` -> write nothing.
 - Reversible change -> write nothing. Hand off.
-- Hard to reverse -> write one ADR in `.dev/adr/NNNN-<slug>.md`, format from
-  `skills/domain-model/ADR-FORMAT.md`. Create `.dev/` and its `.gitignore`
-  line lazily if absent. Context = the numbers, Decision = what,
-  Consequences = cost and risk.
+- Hard to reverse -> write one ADR in `.dev/adr/NNNN-<slug>.md`: a title, 1-3 sentences of
+  context, the decision, and the consequences. Create `.dev/` and its `.gitignore` line
+  lazily if absent. Context = the numbers, Decision = what, Consequences = cost and risk.
 
 Completion: nothing was written, or exactly one ADR path is named.
 
 ## Step 7. Hand off
 
 Do not implement. Do not edit code, tests, rules, or `AGENTS.md`. Do not
-commit.
+commit. A skill named below may not be installed: name it as a suggestion,
+not a requirement.
 
 - a spec -> `/skill:spec-draft`
 - tickets -> `/skill:ticket-breakdown`
