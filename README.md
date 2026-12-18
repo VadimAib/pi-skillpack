@@ -28,6 +28,7 @@ pi -e npm:pi-skillpack
 
 | Skill | Invocation | What it does |
 |---|---|---|
+| `arch-review` | manual | Measure a project's structure on six dimensions and return a verdict - no change or at most 3 findings with options, route and cost; writes one ADR only when the decision is hard to reverse |
 | `deep-dive` | manual | Relentless design-tree interview to sharpen a plan |
 | `domain-model` | manual | Build the project's domain model: glossary of canonical terms and ADRs for hard-to-reverse decisions |
 | `documentation` | manual | Document code changes after session goals are met. Use a scratch log during the session, write final docs once. |
