@@ -42,6 +42,8 @@ A frontier question that needs a fact from an external system (a site, an API, a
 
 The session is done when the frontier is empty: every branch of the design tree visited, every fact looked up, nothing left silently assumed. Do not act on the plan until the user confirms shared understanding.
 
+The terms and decisions that survive the interview belong in the domain model: hand off to `/skill:domain-model` (glossary and ADRs). It may not be installed; if it is not, say so and stop.
+
 ## Pitfalls
 
 - Asking questions out of dependency order.

@@ -87,7 +87,7 @@ what `package.json` or `ls` already says; the file is between 60 and 100 lines.
 
 `INDEX.md` - a table of what lives where, including the root `AGENTS.md` if it is local-only.
 `STATE.md` - exactly these sections, in order: Goal / Context, In progress, Next steps, Open
-questions / tech debt. Empty sections are fine; a state file that starts empty is better than
+questions / tech debt, Done. Empty sections are fine; a state file that starts empty is better than
 one that starts wrong.
 
 Completion: both files exist and `INDEX.md` names every path the workspace will use.

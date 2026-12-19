@@ -61,7 +61,12 @@ Completion: index matches sources/ directory 1:1.
 
 Local rules + map: what is where and for what, how to add a source, keep index in sync.
 
-Completion: map names all files and the add-a-source rule.
+If `AGENTS.md` already exists in this folder, do not create a new one - read it,
+report what is missing, and offer to add a sources-map section instead
+(`project-init` Step 0 rule: never overwrite, add instead).
+
+Completion: map names all files and the add-source rule; an existing AGENTS.md
+was extended, never replaced.
 
 ## Discipline
 

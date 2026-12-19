@@ -75,7 +75,7 @@ Rules:
 ## 6. Prune what is closed
 
 Before adding, remove what is already done. Read the owner's state file and check every item
-under `## Next steps` and `## Open questions / tech debt`: is it still open? A shipped task, a
+under `## In progress`, `## Next steps` and `## Open questions / tech debt`: is it still open? A shipped task, a
 fixed bug or a superseded decision is not state - it is history.
 
 - Move a closed item to `## Done` as one line: what closed, the date, the commit or version.

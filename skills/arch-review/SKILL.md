@@ -19,7 +19,7 @@ what leaks before a push (publish-check), recording a change (documentation).
 
 ## What this skill produces
 
-A decision, not a report. This skill creates no new document type.
+A decision, not a report. This skill creates no measurement file and no audit table. It writes one ADR in `.dev/adr/` only when the verdict is hard to reverse - all three criteria: hard to reverse, surprising without context, real trade-off (see ADR-FORMAT.md).
 
 | Verdict | What remains after the session |
 |---|---|
@@ -103,9 +103,7 @@ Completion: every finding names one surface.
 
 - `No change` -> write nothing.
 - Reversible change -> write nothing. Hand off.
-- Hard to reverse -> write one ADR in `.dev/adr/NNNN-<slug>.md`: a title, 1-3 sentences of
-  context, the decision, and the consequences. Create `.dev/` and its `.gitignore` line
-  lazily if absent. Context = the numbers, Decision = what, Consequences = cost and risk.
+- Hard to reverse -> write one ADR only when all three hold (hard to reverse, surprising without context, real trade-off - see ADR-FORMAT.md): `.dev/adr/NNNN-<slug>.md`, a title, 1-3 sentences of context, the decision, and the consequences. Create `.dev/` and its `.gitignore` line lazily if absent. Context = the numbers, Decision = what, Consequences = cost and risk. Before creating `.dev/adr/`, read `.dev/INDEX.md`: if the project declares its decision record there, append to it instead of starting a second journal.
 
 Completion: nothing was written, or exactly one ADR path is named.
 

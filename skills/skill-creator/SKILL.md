@@ -29,7 +29,8 @@ A skill must work when installed alone. That constrains what it may point at:
 
 - No file from another skill's directory. Inline what you need, even when another skill
   holds a better copy.
-- No `/skill:name` delegation to another skill. Inline the instruction.
+- No `/skill:name` delegation to another skill - that is a hard dependency: the skill cannot run without the other skill installed. Inline the instruction instead.
+- A handoff suggestion such as next, try `/skill:X` if it is installed is allowed: it names an optional next step, never a dependency, and says the skill may not be installed.
 - No path into this pack's dev workspace (`.dev/tools/...`). A stranger does not have it.
 
 Duplication across skills is the price of independence. Keep the copies consistent, not

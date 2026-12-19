@@ -159,3 +159,7 @@ Beyond the patterns: third-party data in fixtures, session dumps and costs.
 git rev-parse HEAD
 git ls-remote origin HEAD    # equal after the push, or it is not published yet
 ```
+
+## Related skills
+
+`arch-review` reviews structure; this check reviews what leaves the repo. They cover different surfaces and neither replaces the other.

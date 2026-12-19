@@ -40,7 +40,7 @@ pi -e npm:pi-skillpack
 | `harness-retro` | manual | Review a session for harness gaps: friction a skill, rule or extension would prevent; proposes ranked fixes, changes nothing |
 | `session-wrap-up` | manual | Wrap-up mode: stop deciding, inventory every open item, classify it, prune what is closed, append what is open, end with a session snapshot |
 | `publish-check` | manual | What becomes readable by strangers before a push, a PR, a screenshot: personal paths, names, secrets, git metadata |
-| `research-collect` | manual | Collect sources on a topic across multiple languages into a research folder; writes to `./researches/<topic>/` relative to where the agent is launched |
+| `research-collect` | manual | Collect sources on a topic across multiple languages into a research folder; writes directly into the current working directory (where the agent is launched) |
 | `skill-creator` | manual | Create, edit or delete a skill or a rule: trigger, cost, routing test, install, release |
 
 Manual skills run only via `/skill:<name>`; automatic ones can also be picked by
