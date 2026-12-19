@@ -15,6 +15,20 @@ Always invoke it explicitly with `/skill:documentation` when you are about to:
 - record what changed after a coding task;
 - the user asks you to document something.
 
+## At session start (before any code work)
+
+1. **Read `AGENTS.md`** — it is the load contract for this repo. It names the global rules,
+   the layer map, the boundaries, and the pointers. An unknown frontmatter field in
+   `AGENTS.md` is a load error; do not ignore it.
+2. **Read `.dev/STATE.md`** if it exists — current state, tech debt, unverified items.
+3. **Read `.dev/scratch/SESSION_LOG.md`** if it exists — decision history and what still
+   needs documentation.
+4. **Verify the file tree** — list `src/`, `tests/`, `agents/`, `prompts/`, `skills/` and
+   confirm every file `AGENTS.md`, `.dev/STATE.md`, or the scratch log mentions actually
+   exists. If a file was added, removed, or renamed, update `AGENTS.md` (and `.dev/STATE.md`
+   if it tracks LOC or file lists) before writing code. `AGENTS.md` must match the real
+   tree; the agent must not work with a stale map of the repo.
+
 ## During the session
 
 - Do **not** edit `README.md`, `API.md`, or `CHANGELOG.md` directly while the session is ongoing.
@@ -23,11 +37,18 @@ Always invoke it explicitly with `/skill:documentation` when you are about to:
 - Append to `.dev/scratch/SESSION_LOG.md` (or TODO comments in code): every change, every decision, every item still needing documentation.
 - The scratch log is your external memory; it protects decisions from being lost in a long context.
 - `.dev/` is agent-facing and gitignored - the scratch log never ships to the public tree.
+- **Keep `AGENTS.md` in sync with the code.** If you create, delete, or rename a file that
+  `AGENTS.md` references (modules, agents, prompts, skills, tests, config), update `AGENTS.md`
+  in the same session. Do not let `AGENTS.md` describe files that no longer exist, and do not
+  let new files go undocumented there.
 
 ## After session goals are met
 
 - Freeze the code.
 - Read `.dev/scratch/SESSION_LOG.md`.
+- **Verify `AGENTS.md` still matches the final file tree** — every file it lists must exist,
+  and every new file created during the session must be reflected there. If `AGENTS.md`
+  drifted, update it before writing final docs.
 - Write the final documentation **once** from the scratch log and the current code, in English.
 - Use `references/final-doc-checklist.md`.
 - Add date and version of last update.
@@ -57,11 +78,12 @@ Agent: /skill:documentation
 
 What the skill does:
 
-1. Reads `.dev/scratch/SESSION_LOG.md` (changes, decisions, items still to document).
-2. Reads the current code / files that changed.
-3. Writes the final documentation **once**: README, API docs, or CHANGELOG - whichever the scratch log lists.
-4. Adds the date and version of last update.
-5. Removes references to deleted code.
-6. Does **not** edit `README.md`, `API.md`, or `CHANGELOG.md` during the session - only after goals are met. ADRs are out of scope: they are written when the decision is made.
+1. Reads `AGENTS.md` (the load contract) and verifies it matches the current file tree.
+2. Reads `.dev/scratch/SESSION_LOG.md` (changes, decisions, items still to document).
+3. Reads the current code / files that changed.
+4. Writes the final documentation **once**: README, API docs, or CHANGELOG - whichever the scratch log lists.
+5. Adds the date and version of last update.
+6. Removes references to deleted code.
+7. Does **not** edit `README.md`, `API.md`, or `CHANGELOG.md` during the session - only after goals are met. ADRs are out of scope: they are written when the decision is made.
 
 The skill is manual: it never auto-fires. If no scratch log exists, it reports that and asks the user to create one first.
