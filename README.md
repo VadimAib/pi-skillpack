@@ -38,6 +38,7 @@ pi -e npm:pi-skillpack
 | `spec-draft` | manual | Turn the conversation into a spec, saved to `.dev/specs/` (agent-facing, gitignored) |
 | `ticket-breakdown` | manual | Break a plan into tracer-bullet tickets with blocking edges, saved to `.dev/specs/` |
 | `harness-retro` | manual | Review a session for harness gaps: friction a skill, rule or extension would prevent; proposes ranked fixes, changes nothing |
+| `session-debt` | manual | Turn a session's problems into open tasks and tech debt in the owning project's .dev/STATE.md. Asks before writing when the owner is ambiguous |
 | `session-wrap-up` | manual | Wrap-up mode: stop deciding, inventory every open item, classify it, prune what is closed, append what is open, end with a session snapshot |
 | `publish-check` | manual | What becomes readable by strangers before a push, a PR, a screenshot: personal paths, names, secrets, git metadata |
 | `research-collect` | manual | Collect sources on a topic across multiple languages into a research folder; writes directly into the current working directory (where the agent is launched) |
