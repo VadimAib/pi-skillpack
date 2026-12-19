@@ -70,6 +70,17 @@ author, EXIF, absolute paths inside a binary.
 
 Beyond the patterns: third-party data in fixtures, session dumps and costs.
 
+## 4b. Local-only references
+
+A tracked file that points at a gitignored path is a dead pointer for anyone who clones
+the repo: the file it names is not there. The fact may be fine; the pointer is not.
+
+See `references/checks.md` # Local-only references.
+
+Report every hit as file:line and ask whether it is intentional. A README line that says
+"`.dev/` is local-only" is intentional; a code comment that says "see
+`.dev/ARCHITECTURE.md`" is not, because the reader cannot.
+
 ## 5. What no command decides
 
 - **Linkability.** Name the two details that together point at one employer, city or account,

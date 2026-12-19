@@ -111,6 +111,17 @@ Empty files land in that list too - glance, do not report them. Whatever this pr
 the report calls "not examined": a screenshot with a face, a tab or a taskbar name, a PDF
 author, EXIF, absolute paths inside a binary.
 
+## Local-only references
+
+```sh
+grep -v '^#' .gitignore | grep -v '^!' | sed 's:/$::' > /tmp/ignored-patterns.txt
+git grep -n -I -F -f /tmp/ignored-patterns.txt -- .
+```
+
+Patterns come from .gitignore, not from the worktree, so a deleted .dev/ still counts.
+ -F treats them literally: named paths like .dev and AGENTS.md match, globs like
+ *.log do not. A hit is a tracked file naming a path the repo does not ship.
+
 ## Report, then publish
 
 ```sh
