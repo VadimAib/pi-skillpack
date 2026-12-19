@@ -38,9 +38,24 @@ If nothing is open, say so and stop.
 | Task | known fix, do it next | `## Next steps` |
 | Tech debt | known limitation, no fix yet | `## Open questions / tech debt` |
 | Decision | two options, needs a choice | `## Open questions / tech debt` |
+| One-off | single, trivial, no recurring risk | not recorded - ask "record or drop?" |
 
 Each entry carries: short title, exact reproduction (command, path or quote), a
 kind line, and an acceptance check.
+
+If a tool or doc behaves differently than assumed, it is a known limitation:
+tech debt until it is actually fixed, not a task. If the fix belongs to another
+project (a library, extension or tool this repo consumes), record it as tech
+debt in that project's record - not as a task here. The mirror case stays a
+task: a known fix in this project that you will do next is `## Next steps`,
+even when you have already described the fix. If the item is about the
+session's own process (how this session worked: re-ran the full suite, no
+scoped target), it is a task - the improvement is the next step - even when
+the fix is only sketched. Do not reclassify on facts you invented - the prompt
+says what happened; whether a scoped target exists is unknown, not "no known
+way". Within the current project, doubt between task and tech debt resolves
+to task: a limitation with an actionable next step is a task; debt is for
+limitations with no actionable next step yet.
 
 ## Step 3. Find the owner's record
 
@@ -59,8 +74,11 @@ Check in this order, stop at the first that exists:
 If none exists, ask: create `<owner>/.dev/STATE.md` (gitignored, agent-facing),
 open an issue, or skip. Never invent a new tracker.
 
-If the owner is not the current project, say so and ask for its path. Do not
-write into the current repo because it happens to be open.
+The entry belongs to the project that owns the thing that must be fixed. If
+that is not the current project and its path is named in the prompt or the
+conversation, write there and say which path you used. If the path is not
+known, ask - do not default to the current record, even when it has a
+`.dev/STATE.md`.
 
 ## Step 4. Write the entries
 
@@ -89,6 +107,9 @@ Rules:
   a commit message.
 - Keep the exact command or quote: it is the reproduction.
 - No secrets, tokens, personal paths or names. Redact them.
+- A live credential in the reproduction (a token, key or password): do not
+  write even a redacted entry yet. Ask whether it is safe to record it
+  redacted and whether the credential needs rotating first.
 - Append; never rewrite the section or regenerate the file.
 
 ## Step 5. Never commit without an explicit request
@@ -102,7 +123,10 @@ Ask before writing when:
 
 - the owner is ambiguous or outside the current project;
 - the record location is unknown;
-- the entry would land in a repo you did not open this session.
+- the entry would land in a repo you did not open this session;
+- the item is a one-off with no recurring risk - ask whether to record it;
+- the only reproduction available contains a live credential;
+- the fix is a literal one-spot correction of an existing fact (a doc line, a path, a version) that this session can make in a single edit - ask whether to fix it in place now instead of recording; record it only when the fix needs more than that one edit.
 
 A wrong entry in the wrong repo is worse than a question.
 
